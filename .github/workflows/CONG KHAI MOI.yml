@@ -26,7 +26,7 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
 
       # chọn thumb tiêu đề bắt đầu
-      SEQ_BASE_RUN: "28"
+      SEQ_BASE_RUN: "29"
       TITLE_START: "15"
       THUMB_START: "15"
 
